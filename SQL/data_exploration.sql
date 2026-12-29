@@ -1,0 +1,2 @@
+-- StockVision Project
+-- SQL scripts for stock market data exploration
